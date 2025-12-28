@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Weather & Currency App</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>Weather & Currency</h1>
+
+    <form id="weather-form">
+      <label for="city">City:</label>
+      <input type="text" id="city" name="city" placeholder="Astana" />
+      <button type="submit">Get data</button>
+    </form>
+
+    <div class="cards">
+      <div class="card" id="weather-card">
+        <h2>Weather</h2>
+        <div id="weather-result"></div>
+      </div>
+
+      <div class="card" id="currency-card">
+        <h2>Currency</h2>
+        <form id="currency-form">
+          <label for="base">Base currency:</label>
+          <input type="text" id="base" value="USD" />
+
+          <label for="target">Target currency:</label>
+          <input type="text" id="target" value="KZT" />
+
+          <button type="submit">Get rate</button>
+        </form>
+        <div id="currency-result"></div>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
